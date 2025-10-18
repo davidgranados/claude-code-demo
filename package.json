@@ -10,9 +10,9 @@
     "test": "vitest",
     "test:ui": "vitest --ui",
     "test:coverage": "vitest --coverage",
-    "test:frontend": "vitest --config vitest.config.frontend.ts",
-    "test:frontend:ui": "vitest --ui --config vitest.config.frontend.ts",
-    "test:frontend:coverage": "vitest run --coverage --config vitest.config.frontend.ts"
+    "test:frontend": "vitest --config vitest.config.frontend.mts",
+    "test:frontend:ui": "vitest --ui --config vitest.config.frontend.mts",
+    "test:frontend:coverage": "vitest run --coverage --config vitest.config.frontend.mts"
   },
   "dependencies": {
     "@ai-sdk/ui-utils": "^0.0.20",

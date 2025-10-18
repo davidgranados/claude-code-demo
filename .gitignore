@@ -35,3 +35,9 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 prompts.txt
+
+# claude
+.claude/settings.local.json
+
+# mcp
+.playwright-mcp/

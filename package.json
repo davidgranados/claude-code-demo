@@ -9,7 +9,10 @@
     "lint": "next lint",
     "test": "vitest",
     "test:ui": "vitest --ui",
-    "test:coverage": "vitest --coverage"
+    "test:coverage": "vitest --coverage",
+    "test:frontend": "vitest --config vitest.config.frontend.ts",
+    "test:frontend:ui": "vitest --ui --config vitest.config.frontend.ts",
+    "test:frontend:coverage": "vitest run --coverage --config vitest.config.frontend.ts"
   },
   "dependencies": {
     "@ai-sdk/ui-utils": "^0.0.20",

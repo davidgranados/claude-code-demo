@@ -4,6 +4,7 @@ import { Button } from "./ui/button";
 import { SidebarTrigger } from "./ui/sidebar";
 import { GitIcon, VercelIcon } from "../app/features/conversation/components/icons";
 import Link from "next/link";
+import { ThemeToggle } from "./theme-toggle";
 
 export const Navbar = () => {
   return (
@@ -12,8 +13,8 @@ export const Navbar = () => {
         <SidebarTrigger />
         <h1 className="text-lg font-semibold">AI Chat</h1>
       </div>
-      <div className="flex gap-2">
-        {/* Add other nav items here if needed */}
+      <div className="flex gap-2 shrink-0">
+        <ThemeToggle />
       </div>
     </div>
   );
